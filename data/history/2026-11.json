@@ -398,5 +398,7 @@
 {"timestamp_utc":"2026-11-29T00:17:01Z","local_date":"2026-11-28","local_hour":16,"weekday":"Sat","direction":"A","duration_seconds":10970,"static_duration_seconds":11260,"distance_meters":303918},
 {"timestamp_utc":"2026-11-29T00:17:01Z","local_date":"2026-11-28","local_hour":16,"weekday":"Sat","direction":"B","duration_seconds":10960,"static_duration_seconds":11032,"distance_meters":302060},
 {"timestamp_utc":"2026-11-29T01:17:01Z","local_date":"2026-11-28","local_hour":17,"weekday":"Sat","direction":"A","duration_seconds":11285,"static_duration_seconds":11514,"distance_meters":304730},
-{"timestamp_utc":"2026-11-29T01:17:01Z","local_date":"2026-11-28","local_hour":17,"weekday":"Sat","direction":"B","duration_seconds":10740,"static_duration_seconds":10841,"distance_meters":302449}
+{"timestamp_utc":"2026-11-29T01:17:01Z","local_date":"2026-11-28","local_hour":17,"weekday":"Sat","direction":"B","duration_seconds":10740,"static_duration_seconds":10841,"distance_meters":302449},
+{"timestamp_utc":"2026-11-29T02:17:01Z","local_date":"2026-11-28","local_hour":18,"weekday":"Sat","direction":"A","duration_seconds":11322,"static_duration_seconds":11476,"distance_meters":303918},
+{"timestamp_utc":"2026-11-29T02:17:01Z","local_date":"2026-11-28","local_hour":18,"weekday":"Sat","direction":"B","duration_seconds":10544,"static_duration_seconds":10663,"distance_meters":302449}
 ]

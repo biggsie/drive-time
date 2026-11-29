@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-11-29T01:17:01Z",
+  "generated_at_utc": "2026-11-29T02:17:01Z",
   "routing_preference": "TRAFFIC_AWARE_OPTIMAL",
   "traffic_model": "BEST_GUESS",
   "routes": {
@@ -11,38 +11,38 @@
       "forecast": [
         {
           "offset_hours": 0,
-          "requested_at_utc": "2026-11-29T01:17:01Z",
-          "departure_time_utc": "2026-11-29T01:17:01Z",
-          "duration_seconds": 11285,
-          "static_duration_seconds": 11514,
-          "distance_meters": 304730
+          "requested_at_utc": "2026-11-29T02:17:01Z",
+          "departure_time_utc": "2026-11-29T02:17:01Z",
+          "duration_seconds": 11322,
+          "static_duration_seconds": 11476,
+          "distance_meters": 303918
         },
         {
           "offset_hours": 1,
-          "requested_at_utc": "2026-11-29T01:17:01Z",
-          "departure_time_utc": "2026-11-29T02:17:01Z",
-          "duration_seconds": 11349,
-          "static_duration_seconds": 11525,
+          "requested_at_utc": "2026-11-29T02:17:01Z",
+          "departure_time_utc": "2026-11-29T03:17:01Z",
+          "duration_seconds": 11330,
+          "static_duration_seconds": 11547,
           "distance_meters": 304730
         },
         {
           "offset_hours": 3,
-          "requested_at_utc": "2026-11-29T01:17:01Z",
-          "departure_time_utc": "2026-11-29T04:17:01Z",
-          "duration_seconds": 10959,
+          "requested_at_utc": "2026-11-29T02:17:01Z",
+          "departure_time_utc": "2026-11-29T05:17:01Z",
+          "duration_seconds": 10950,
           "static_duration_seconds": 11179,
           "distance_meters": 304730
         }
       ],
       "now": {
-        "timestamp_utc": "2026-11-29T01:17:01Z",
+        "timestamp_utc": "2026-11-29T02:17:01Z",
         "local_date": "2026-11-28",
-        "local_hour": 17,
+        "local_hour": 18,
         "weekday": "Sat",
         "direction": "A",
-        "duration_seconds": 11285,
-        "static_duration_seconds": 11514,
-        "distance_meters": 304730
+        "duration_seconds": 11322,
+        "static_duration_seconds": 11476,
+        "distance_meters": 303918
       }
     },
     "B": {
@@ -52,37 +52,37 @@
       "forecast": [
         {
           "offset_hours": 0,
-          "requested_at_utc": "2026-11-29T01:17:01Z",
-          "departure_time_utc": "2026-11-29T01:17:01Z",
-          "duration_seconds": 10740,
-          "static_duration_seconds": 10841,
+          "requested_at_utc": "2026-11-29T02:17:01Z",
+          "departure_time_utc": "2026-11-29T02:17:01Z",
+          "duration_seconds": 10544,
+          "static_duration_seconds": 10663,
           "distance_meters": 302449
         },
         {
           "offset_hours": 1,
-          "requested_at_utc": "2026-11-29T01:17:01Z",
-          "departure_time_utc": "2026-11-29T02:17:01Z",
-          "duration_seconds": 10564,
-          "static_duration_seconds": 10763,
+          "requested_at_utc": "2026-11-29T02:17:01Z",
+          "departure_time_utc": "2026-11-29T03:17:01Z",
+          "duration_seconds": 10448,
+          "static_duration_seconds": 10697,
           "distance_meters": 302449
         },
         {
           "offset_hours": 3,
-          "requested_at_utc": "2026-11-29T01:17:01Z",
-          "departure_time_utc": "2026-11-29T04:17:01Z",
-          "duration_seconds": 10452,
+          "requested_at_utc": "2026-11-29T02:17:01Z",
+          "departure_time_utc": "2026-11-29T05:17:01Z",
+          "duration_seconds": 10415,
           "static_duration_seconds": 10858,
           "distance_meters": 302561
         }
       ],
       "now": {
-        "timestamp_utc": "2026-11-29T01:17:01Z",
+        "timestamp_utc": "2026-11-29T02:17:01Z",
         "local_date": "2026-11-28",
-        "local_hour": 17,
+        "local_hour": 18,
         "weekday": "Sat",
         "direction": "B",
-        "duration_seconds": 10740,
-        "static_duration_seconds": 10841,
+        "duration_seconds": 10544,
+        "static_duration_seconds": 10663,
         "distance_meters": 302449
       }
     }
