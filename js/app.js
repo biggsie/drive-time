@@ -81,11 +81,16 @@ function render() {
   const nowPoint = forecast.find(p => p.offset === 0);
   const freeFlow = freeFlowSeconds(forecast, observed);
   const fresh = latest?.generated_at_utc ? now - new Date(latest.generated_at_utc) : Infinity;
+  const isStale = Number.isFinite(fresh) && fresh > config.refresh.stale_after_hours * HOUR;
+  $('#now-label').textContent = isStale ? 'Last reading' : 'Leave now';
+  $('#now-value').classList.toggle('stale-value', Boolean(nowPoint) && isStale);
   if (nowPoint) {
     $('#now-value').textContent = fmtDuration(nowPoint.d);
     $('#now-value').classList.remove('empty-value');
-    $('#now-caption').textContent = `Leaving at ${time.format(nowPoint.t)}` +
-      (freeFlow ? ` · ${signed(nowPoint.d - freeFlow)} vs no traffic` : '');
+    $('#now-caption').textContent = isStale
+      ? `Leaving at ${time.format(nowPoint.t)} · ${ago(fresh)}`
+      : `Leaving at ${time.format(nowPoint.t)}` +
+        (freeFlow ? ` · ${signed(nowPoint.d - freeFlow)} vs no traffic` : '');
   } else {
     $('#now-value').textContent = '–';
     $('#now-value').classList.add('empty-value');
@@ -115,7 +120,7 @@ function render() {
     $('#lw-value').textContent = fmtDuration(lw.d);
     $('#lw-value').classList.remove('empty-value');
     $('#lw-caption').textContent = `Left at ${time.format(lw.orig)}` +
-      (nowPoint ? ` · now is ${signed(nowPoint.d - lw.d)}` : '');
+      (nowPoint && !isStale ? ` · now is ${signed(nowPoint.d - lw.d)}` : '');
   } else {
     $('#lw-value').textContent = '–';
     $('#lw-value').classList.add('empty-value');

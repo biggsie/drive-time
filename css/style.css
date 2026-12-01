@@ -74,6 +74,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .stat-label { color: var(--ink-2); font-size: clamp(16px, 1.7vw, 24px); font-weight: 500; }
 .stat-value { font-size: clamp(36px, 6vw, 96px); font-weight: 650; letter-spacing: -0.02em; line-height: 1.05; }
 .stat-value.empty-value { color: var(--ink-3); font-weight: 400; }
+/* A reading older than refresh.stale_after_hours is history, not "leave now". */
+.stat-value.stale-value { color: var(--ink-3); }
 .stat-caption { color: var(--ink-2); font-size: clamp(16px, 1.6vw, 22px); min-height: 1.3em; }
 
 .chart-wrap { grid-row: 4; min-height: 0; position: relative; touch-action: none; }

@@ -2,9 +2,12 @@ name: Collect drive times
 
 # GitHub's hourly cron fired only about every 8 hours for this repo, so each run now
 # stays alive for ~5.5 hours collecting at :17 past every hour
-# (scripts/collect-loop.sh), then starts the next run itself. The cron below is a
-# backstop that restarts the chain if it ever breaks; the loop skips a reading when
-# the last one is under 50 minutes old, so overlaps never double up on API calls.
+# (scripts/collect-loop.sh). Each run queues its successor as soon as it STARTS:
+# the concurrency group holds it until this run ends, so if a run dies part-way
+# (e.g. the hosted runner is lost, which happened on 2026-11-30) the queued run takes
+# over at once instead of the chain breaking until the next cron backstop. The loop
+# skips a reading when the last one is under 50 minutes old, so overlaps never double
+# up on API calls.
 # Public repo: Actions minutes are free.
 
 on:
@@ -16,7 +19,8 @@ permissions:
   contents: write
   actions: write
 
-# One run at a time; at most one more waits. A waiting run starts a fresh loop.
+# One run at a time; at most one more waits (a newer pending run replaces an older
+# one). To stop collection, disable the workflow in the Actions tab.
 concurrency:
   group: collect
   cancel-in-progress: false
@@ -26,6 +30,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
+      # Queue the successor first. It waits in the concurrency group (one pending run
+      # at most) and starts the moment this run ends, however it ends.
+      - name: Queue the next run
+        id: handoff
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"
+
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
@@ -37,10 +50,9 @@ jobs:
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
         run: bash scripts/collect-loop.sh
 
-      # Not on cancel, so cancelling a run in the Actions tab stops the chain
-      # (the hourly cron will still restart it).
+      # Fallback only if queuing at the start failed.
       - name: Start the next run
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.handoff.outcome == 'failure' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run collect.yml --ref "${{ github.ref_name }}"
