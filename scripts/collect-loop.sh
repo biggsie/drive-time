@@ -5,14 +5,14 @@
 # about every 8 hours), so one workflow run stays alive for ~5.5 hours, collecting
 # at :17 past each hour, and then the workflow starts the next run itself.
 #
-# A reading is skipped if the last one is under 50 minutes old, so overlapping
+# A reading is skipped if the last one is under 20 minutes old, so overlapping
 # runs (cron backstop, manual runs) never double up on API calls.
 
 set -euo pipefail
 
 LOOP_MINUTES="${LOOP_MINUTES:-330}"     # stop starting new waits after this long
 COLLECT_MINUTE="${COLLECT_MINUTE:-17}"  # minute past the hour to collect
-MIN_GAP_MINUTES="${MIN_GAP_MINUTES:-50}"
+MIN_GAP_MINUTES="${MIN_GAP_MINUTES:-20}"  # >50 skipped the :17 slot after an off-hour manual run
 
 deadline=$(( $(date -u +%s) + LOOP_MINUTES * 60 ))
 

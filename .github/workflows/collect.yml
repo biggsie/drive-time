@@ -6,7 +6,7 @@ name: Collect drive times
 # the concurrency group holds it until this run ends, so if a run dies part-way
 # (e.g. the hosted runner is lost, which happened on 2026-11-30) the queued run takes
 # over at once instead of the chain breaking until the next cron backstop. The loop
-# skips a reading when the last one is under 50 minutes old, so overlaps never double
+# skips a reading when the last one is under 20 minutes old, so overlaps never double
 # up on API calls.
 # Public repo: Actions minutes are free.
 
