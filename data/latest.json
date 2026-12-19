@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-19T03:17:01Z",
+  "generated_at_utc": "2026-12-19T04:17:01Z",
   "routing_preference": "TRAFFIC_AWARE_OPTIMAL",
   "traffic_model": "BEST_GUESS",
   "routes": {
@@ -11,38 +11,38 @@
       "forecast": [
         {
           "offset_hours": 0,
-          "requested_at_utc": "2026-12-19T03:17:01Z",
-          "departure_time_utc": "2026-12-19T03:17:01Z",
-          "duration_seconds": 11350,
-          "static_duration_seconds": 11338,
-          "distance_meters": 305809
+          "requested_at_utc": "2026-12-19T04:17:01Z",
+          "departure_time_utc": "2026-12-19T04:17:01Z",
+          "duration_seconds": 11012,
+          "static_duration_seconds": 11222,
+          "distance_meters": 304729
         },
         {
           "offset_hours": 1,
-          "requested_at_utc": "2026-12-19T03:17:01Z",
-          "departure_time_utc": "2026-12-19T04:17:01Z",
-          "duration_seconds": 11157,
+          "requested_at_utc": "2026-12-19T04:17:01Z",
+          "departure_time_utc": "2026-12-19T05:17:01Z",
+          "duration_seconds": 11175,
           "static_duration_seconds": 11222,
           "distance_meters": 304729
         },
         {
           "offset_hours": 3,
-          "requested_at_utc": "2026-12-19T03:17:01Z",
-          "departure_time_utc": "2026-12-19T06:17:01Z",
-          "duration_seconds": 11253,
+          "requested_at_utc": "2026-12-19T04:17:02Z",
+          "departure_time_utc": "2026-12-19T07:17:02Z",
+          "duration_seconds": 11472,
           "static_duration_seconds": 11222,
           "distance_meters": 304729
         }
       ],
       "now": {
-        "timestamp_utc": "2026-12-19T03:17:01Z",
+        "timestamp_utc": "2026-12-19T04:17:01Z",
         "local_date": "2026-12-18",
-        "local_hour": 19,
+        "local_hour": 20,
         "weekday": "Fri",
         "direction": "A",
-        "duration_seconds": 11350,
-        "static_duration_seconds": 11338,
-        "distance_meters": 305809
+        "duration_seconds": 11012,
+        "static_duration_seconds": 11222,
+        "distance_meters": 304729
       }
     },
     "B": {
@@ -52,38 +52,38 @@
       "forecast": [
         {
           "offset_hours": 0,
-          "requested_at_utc": "2026-12-19T03:17:01Z",
-          "departure_time_utc": "2026-12-19T03:17:01Z",
-          "duration_seconds": 10359,
-          "static_duration_seconds": 10919,
-          "distance_meters": 302449
+          "requested_at_utc": "2026-12-19T04:17:02Z",
+          "departure_time_utc": "2026-12-19T04:17:02Z",
+          "duration_seconds": 10447,
+          "static_duration_seconds": 10912,
+          "distance_meters": 302561
         },
         {
           "offset_hours": 1,
-          "requested_at_utc": "2026-12-19T03:17:01Z",
-          "departure_time_utc": "2026-12-19T04:17:01Z",
-          "duration_seconds": 10434,
+          "requested_at_utc": "2026-12-19T04:17:02Z",
+          "departure_time_utc": "2026-12-19T05:17:02Z",
+          "duration_seconds": 10669,
           "static_duration_seconds": 10912,
           "distance_meters": 302561
         },
         {
           "offset_hours": 3,
-          "requested_at_utc": "2026-12-19T03:17:02Z",
-          "departure_time_utc": "2026-12-19T06:17:02Z",
-          "duration_seconds": 11027,
+          "requested_at_utc": "2026-12-19T04:17:02Z",
+          "departure_time_utc": "2026-12-19T07:17:02Z",
+          "duration_seconds": 11136,
           "static_duration_seconds": 10919,
           "distance_meters": 302449
         }
       ],
       "now": {
-        "timestamp_utc": "2026-12-19T03:17:01Z",
+        "timestamp_utc": "2026-12-19T04:17:02Z",
         "local_date": "2026-12-18",
-        "local_hour": 19,
+        "local_hour": 20,
         "weekday": "Fri",
         "direction": "B",
-        "duration_seconds": 10359,
-        "static_duration_seconds": 10919,
-        "distance_meters": 302449
+        "duration_seconds": 10447,
+        "static_duration_seconds": 10912,
+        "distance_meters": 302561
       }
     }
   },
